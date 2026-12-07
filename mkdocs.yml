@@ -1,0 +1,29 @@
+site_name: "URPN 201: The Evolving City"
+site_description: "A public course archive for URPN 201 at Texas A&M University"
+site_url: https://npr99.github.io/URPN201/
+theme:
+  name: mkdocs
+nav:
+  - Home: index.md
+  - "00 - Welcome and Getting Started": 00-welcome.md
+  - "01 - Part 1: The Evolution of Cities": 01-evolution-of-cities.md
+  - "02 - Part 2: Urban Culture and Society": 02-urban-culture-and-society.md
+  - "03 - Part 3: Urban Space": 03-urban-space.md
+  - "04 - Image Gallery 1: Parts 1–3": 04-image-gallery-1.md
+  - "05 - Part 4: Urban Politics, Governance, and Economics": 05-urban-politics-governance-economics.md
+  - "06 - Part 5: Urban Planning History and Visions": 06-urban-planning-history-and-visions.md
+  - "07 - Image Gallery 2: Parts 4–5": 07-image-gallery-2.md
+  - "08 - Part 6: Urban Planning Theory and Practice": 08-urban-planning-theory-and-practice.md
+  - "09 - Part 7: Urban Design and Placemaking": 09-urban-design-and-placemaking.md
+  - "10 - Part 8: Urban Futures and Global Challenges": 10-urban-futures-and-global-challenges.md
+  - "11 - Image Gallery 3: Parts 6–8": 11-image-gallery-3.md
+  - "12 - Films and Urban Perspectives": 12-films-and-urban-perspectives.md
+  - "13 - Final Presentation": 13-final-presentation.md
+  - Course resources:
+      - Course syllabus: resources/course-syllabus.md
+      - TAMU CORE requirements and rubrics: resources/tamu-core-requirements-and-rubrics.md
+      - AICP Code of Ethics: resources/aicp-code-of-ethics.md
+      - Assessment rubrics: resources/assessment-rubrics.md
+      - Reading strategies: resources/reading-strategies.md
+      - Accessibility and copyright: resources/accessibility-and-copyright.md
+      - Artificial Intelligence Reading Buddy: resources/ai-reading-buddy.md
