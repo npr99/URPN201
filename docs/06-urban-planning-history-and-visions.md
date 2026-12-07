@@ -1,4 +1,4 @@
-# 06 - Part 5: Urban Planning History and Visions
+# Part 5: Urban Planning History and Visions
 
 ## Welcome and overview
 

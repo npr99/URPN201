@@ -1,4 +1,4 @@
-# 09 - Part 7: Urban Design and Placemaking
+# Part 7: Urban Design and Placemaking
 
 ## Welcome and overview
 

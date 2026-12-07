@@ -1,4 +1,4 @@
-# 08 - Part 6: Urban Planning Theory and Practice
+# Part 6: Urban Planning Theory and Practice
 
 ## Welcome and overview
 

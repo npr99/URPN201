@@ -1,4 +1,4 @@
-# 01 - Part 1: The Evolution of Cities
+# Part 1: The Evolution of Cities
 
 ## Welcome and overview
 

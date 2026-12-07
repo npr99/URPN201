@@ -1,4 +1,4 @@
-# 11 - Image Gallery 3: Parts 6–8
+# Image Gallery 3: Parts 6–8
 
 ## Gallery overview
 

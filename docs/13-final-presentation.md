@@ -1,4 +1,4 @@
-# 13 - Final Presentation
+# Final Presentation
 
 ## Final presentation instructions
 

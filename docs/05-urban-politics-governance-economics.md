@@ -1,4 +1,4 @@
-# 05 - Part 4: Urban Politics, Governance, and Economics
+# Part 4: Urban Politics, Governance, and Economics
 
 ## Welcome and overview
 

@@ -1,4 +1,4 @@
-# 00 - Welcome and Getting Started
+# Welcome and Getting Started
 
 ## Course overview and philosophy
 

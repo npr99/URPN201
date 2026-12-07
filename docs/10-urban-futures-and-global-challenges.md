@@ -1,4 +1,4 @@
-# 10 - Part 8: Urban Futures and Global Challenges
+# Part 8: Urban Futures and Global Challenges
 
 ## Welcome and overview
 

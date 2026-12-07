@@ -1,4 +1,4 @@
-# 02 - Part 2: Urban Culture and Society
+# Part 2: Urban Culture and Society
 
 ## Welcome and overview
 

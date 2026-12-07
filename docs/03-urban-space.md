@@ -1,4 +1,4 @@
-# 03 - Part 3: Urban Space
+# Part 3: Urban Space
 
 ## Welcome and overview
 
