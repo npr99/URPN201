@@ -48,8 +48,6 @@ Start with the [Welcome and Getting Started page](https://npr99.github.io/URPN20
 | Review assessment objectives | [TAMU CORE Requirements and Rubrics](https://npr99.github.io/URPN201/admin/tamu-core-requirements-and-rubrics/) | Explain learning objectives without inventing a score. |
 | Find official requirements | [Course Syllabus](https://npr99.github.io/URPN201/admin/course-syllabus/) | Refer to the syllabus, and direct students to Canvas for current details. |
 
-**Link reliability:** These are explicit URLs derived from the supplied `mkdocs.yml` navigation and MkDocs naming conventions. They must be checked after publication; a path should not be treated as verified live merely because it is listed here. Do not silently replace a failed URL with a guessed one.
-
 ## 4. Learning Progression
 
 ### Orientation and Urban Profile
