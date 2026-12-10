@@ -2,7 +2,7 @@ site_name: "URPN 201: The Evolving City"
 site_description: "A public course archive for URPN 201 at Texas A&M University"
 site_url: https://npr99.github.io/URPN201/
 theme:
-  name: mkdocs
+  name: readthedocs
 nav:
   - Home: index.md
   - "00 - Welcome and Getting Started": 00-welcome.md
