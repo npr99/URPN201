@@ -1,84 +1,174 @@
 # Welcome and Getting Started 👋
 
-Welcome to **URPN 201: The Evolving City**, an undergraduate course at **Texas A&M University**. I'm **[Dr. Nathanael Rosenheim](resources/rosenheim_aboutme.md)**, and I invite you to explore a question that has no single answer: **What makes a city, and how do cities change?**
+Welcome to **URPN 201: The Evolving City**, an undergraduate course at **Texas A&M University**. I'm **[Dr. Nathanael Rosenheim](resources/rosenheim_aboutme.md)**, and I invite you to explore a question that has no single answer:
+
+**What makes a city, and how do cities change?**
 
 Cities are shaped by the people who live in them, the decisions we make, and the social, economic, political, environmental, and technological forces around us. You already bring useful knowledge from places you have lived, visited, or experienced. This course starts there.
 
-I have spent many years studying cities, but there is always more to learn. What excites me most about this course is the opportunity to hear how 100+ different people experience and understand cities. You each bring perspectives that I may not have considered. That is one reason I have designed this course around your choices, interpretations, and reflections. I hope you will learn from the readings and from one another, and I fully expect to learn from you as well.
+I have spent many years studying cities, but there is always more to learn. What excites me most about this course is the opportunity to hear how more than 100 different people experience and understand cities. You each bring perspectives that I may not have considered.
 
-## Course overview and philosophy 🧭
+That is why I have designed this course around **your curiosity, choices, interpretations, and creativity**. I hope you will learn from the readings and from one another, and I fully expect to learn from you as well.
 
-Our shared guide is *The City Reader*, edited by Richard T. LeGates and Frederic Stout (sixth edition, 2015). Think of the book as a **landscape to explore**, not a list of articles to read from beginning to end. You will encounter a range of perspectives, identify questions that interest you, and choose a few readings to examine more closely.
+## Course Overview and Philosophy 🧭
 
-The course is **online and asynchronous**. You can explore the book's parts in an order that interests you, while keeping track of course deadlines in Canvas. You are not expected to read every article in full.
+Our shared guide is ***The City Reader***, edited by Richard T. LeGates and Frederic Stout (sixth edition, 2015). Explore its contents in [The City Reader outline](readings/the_city_reader_outline.md).
 
-Your learning journey has several steps:
+Think of the book as a **landscape** with a **world-class museum** to explore, not a list of articles to read from beginning to end.
 
-1. **Orient:** Explore the book and rank its eight parts by interest.
-2. **Explore (Level 1):** Read a part's introduction, review contributors, browse its articles, and rank them.
-3. **Preview (Level 2):** Examine the editors' introductions and selected portions of your top three articles in that part. Compare their ideas and your reactions.
-4. **Read closely:** Choose one article from a gallery grouping and read it in full.
-5. **Interpret and share:** Select or create one image and explain its connection to the article in a **3–5-minute video**.
-6. **Reflect and synthesize:** Build on three close readings and three gallery presentations in your final presentation.
+You will encounter different perspectives on cities, discover questions that interest you, and select readings to examine more closely.
 
-### Work toward one gallery at a time
+The course is **online and asynchronous**. You can explore the book's eight parts in an order that interests you while keeping track of assignments in Canvas.
 
-There are three Image Gallery groupings:
+**You are not expected to read every article in full.**
 
-- **Gallery 1:** Parts 1–3
-- **Gallery 2:** Parts 4–5
-- **Gallery 3:** Parts 6–8
+### Your Learning Journey
 
-**Choose whichever grouping interests you first.** Complete Levels 1 and 2 for each part in that grouping, then select one article to read completely and prepare your first Image Gallery presentation. Submit that gallery **as early as you reasonably can** so I have an opportunity to give feedback you can use on the next two. Then choose another grouping and repeat. You may explore other parts whenever you wish; you do not need to wait for feedback before continuing.
+The course follows a progression from exploration to interpretation to creative communication.
 
-The goal is not to prove that your views have changed. You may find that a reading reinforces, complicates, expands, or challenges your understanding of cities. Each is a worthwhile outcome when you can explain your reasoning.
+**🧭 Orient: Discover Your Interests**
 
-## Personal experiences with cities
+Explore the book, reflect on your experiences with cities, and rank its eight parts according to your interests.
 
-Before exploring what other writers think about cities, consider your own experiences. A city might mean a neighborhood, a busy street, a small town you know well, a transit trip, a public park, or a place you visited once.
+**📖 Explore (Level 1): Discover Authors and Ideas**
 
-In the **Urban Experience Profile** assignment in Canvas, you will reflect on places that have shaped your perspective and questions you bring to the course. You can choose how much personal information to share. The purpose is to establish a starting point you can revisit later, not to judge your background or experience.
+Read each Part introduction, explore the articles, and identify connections to the course learning outcomes.
 
-## Introduction to *The City Reader* 📖
+Select three articles from each Part that interest you.
 
-Start by looking at the **table of contents** and **contributors**, then read the **book introduction and prologue**. Notice how the eight parts organize different ways of studying cities. You do not need to read every part introduction yet; those are part of your later Level 1 exploration.
+See the [Part 1 Level 1 activity](01-level1_explore_select.md) for an example.
 
-As you browse, pay attention to the authors, original publication years, historical settings, and questions that catch your attention. Different readings may describe cities, argue for how cities ought to be, or present particular experiences and interpretations.
+**🔎 Examine and Reflect (Level 2): Investigate Your Selections**
 
-## Initial interest ranking
+Preview your three selected articles by examining the editors' introductions, authors' introductions and conclusions, headings, tables, and figures.
 
-After your first tour of the book, **rank all eight parts from most to least interesting** and briefly explain what drew you to your top choices. This is a record of your current curiosity, **not a test with correct answers**. You will have opportunities to revisit the ranking as you explore.
+Identify the issues or problems the authors address, examine how they present information, and reflect on connections to your own experiences.
 
-Submit the initial ranking through its Canvas assignment. Your first choice can help you decide which Image Gallery grouping to begin with.
+You will also begin imagining how you might communicate an idea from the readings creatively.
 
-## Reading strategies and tools
+See the [Part 1 Level 2 activity](02-level2_examine_reflect.md) for an example.
 
-Academic reading does not always mean reading every page in sequence. We will practice three approaches for different purposes:
+**🎨 Imagine Gallery: Read, Interpret, and Create**
 
-- **Browse:** Understand the scope of a part and what is available.
-- **Preview:** Examine the framing, beginning, ending, headings, and figures of promising articles.
-- **Read closely:** Follow an entire argument, examine its evidence, and develop your own interpretation.
+Choose one article from each [Imagine Gallery](03-imagine.md) grouping and read it in full.
 
-I also encourage you to experiment with tools and habits that work for you. These might include **text-to-speech or PDF readers** (such as Voice Dream Reader), annotation, short reading notes, or a question log. The [reading strategies page](resources/reading-strategies.md) will collect optional suggestions and resources, including selected learning videos.
+Create something that communicates your interpretation of an idea from the reading.
+
+Your creation might be:
+
+- A photograph or drawing.
+- An AI-generated image.
+- A map, diagram, or collage.
+- A poem or short story.
+- A song or audio recording.
+- A video or presentation.
+- Another creative format that helps communicate your ideas.
+
+You will explain how your creation connects to the article and the course learning outcomes.
+
+**💡 Reflect and Synthesize**
+
+As you explore the readings, revisit your initial Urban Profile.
+
+Consider how the authors' perspectives reinforce, clarify, complicate, or challenge your understanding of cities.
+
+Your [final presentation](05-final-presentation.md) will bring together ideas and discoveries from across the course.
+
+## Work Toward One Imagine Gallery at a Time
+
+There are three Imagine Gallery groupings:
+
+- **Imagine Gallery 1:** Parts 1–3
+- **Imagine Gallery 2:** Parts 4–5
+- **Imagine Gallery 3:** Parts 6–8
+
+**Choose whichever grouping interests you first.**
+
+Complete Levels 1 and 2 for each Part in that grouping. Then select one article to read completely and develop your Imagine Gallery creation.
+
+I recommend submitting your first gallery assignment **as early as you reasonably can** ideally before Wednesday, so I have an opportunity to provide feedback you can use on your next two creations.
+
+You may explore other Parts whenever you wish. You do not need to wait for feedback before continuing.
+
+The goal is not to prove that your views have changed. You may find that a reading reinforces, complicates, expands, or challenges your understanding of cities.
+
+Each is a worthwhile outcome when you can explain your reasoning.
+
+
+### 🌳 Take Your Reading Into the City
+
+Sometimes the best place to read about cities is in a city.
+
+You might:
+
+- Read Jane Jacobs while sitting at a lively street café.
+- Explore Ebenezer Howard's ideas while visiting a planned suburban neighborhood.
+- Read about parks while relaxing in a park.
+- Explore public-space theory while observing a plaza or town square.
+
+Notice what the reading helps you see.
+
+Does the place illustrate the author's ideas? Does it challenge them?
+
+These [self-guided field experiences](resources/field-reading.md) are **entirely optional**. You can also explore places through photographs, maps, or your own memories.
+
+No travel or additional expense is required.
 
 ## Artificial Intelligence Reading Buddy 🤝
 
-The **[AI Reading Buddy](resources/ai-reading-buddy.md)** is an optional guide for exploring the book, discussing difficult ideas, checking your understanding with practice questions, and preparing to explain your own interpretations. It is designed to ask questions, not simply provide answers.
+The **[AI Reading Buddy](resources/ai-reading-buddy.md)** is an optional companion designed to help you explore *The City Reader*.
 
-You may use it to support your work, but **you remain responsible for reading, checking sources and page numbers, making decisions, and submitting your own work**. You do not need to use artificial intelligence to succeed in this course.
+Think of it as a reading partner that can ask questions, introduce ideas, explain unfamiliar concepts, and help you discover authors who might interest you.
 
-## Student discussion: How do you read?
+It can help you:
 
-We all have different reading habits. Some prefer paper, others read on screens or listen to text; some annotate, sketch, highlight, or discuss ideas aloud.
+- Explore a Part introduction one paragraph at a time.
+- Connect readings to your experiences.
+- Discover authors whose ideas might interest or challenge you.
+- Understand unfamiliar words and concepts.
+- Develop reading strategies and manage your time.
+- Brainstorm creative ideas for the Imagine Gallery.
+- Keep a record of your discoveries in a Student Journey.
 
-In the **How Do You Read?** Canvas discussion, you are invited to share a reading strategy that works for you, a tool you have tried, or a challenge you are working through. You can also explore classmates' suggestions and try a new approach. The discussion is **optional and ungraded**.
+You may use the AI Reading Buddy, another approved AI tool, or no AI at all.
 
-## Your first steps ✅
+**You do not need AI to succeed in this course.**
 
-1. Read the **[official syllabus](https://tamu.simplesyllabus.com/doc/kyg48op8u/Spring-2027-College-Station-URPN-201-700-%2862498%29-THE-EVOLVING-CITY?mode=view)** and review the Welcome module in Canvas.
-2. Complete your **Urban Experience Profile**.
-3. Explore *The City Reader* and submit your **initial eight-part interest ranking**.
-4. Consider the reading strategies and optional Reading Buddy.
-5. **Choose your first Image Gallery grouping** and begin exploring its parts.
+If you enjoy reading independently, follow your curiosity.
 
-I plan to be available for questions and discussion during the minimester, generally **1:00–5:00 p.m.** Check Canvas for current contact and meeting information. I look forward to seeing which paths through the book you choose.
+If you prefer discussing ideas with classmates or with me, that is equally welcome.
+
+If AI helps you engage with challenging material, I encourage you to explore it thoughtfully.
+
+Regardless of your approach, **you remain responsible for reading, checking sources and page numbers, developing your interpretations, and submitting your own work**.
+
+
+## Our Learning Community 🌱
+
+Although this course is asynchronous, we are exploring the same collection of ideas together.
+
+You may follow different paths through the readings, but your discoveries can help others see cities differently.
+
+Throughout the course, I may introduce **collective class challenges** that recognize our progress, creativity, and support for one another.
+
+These challenges are intended to encourage participation and celebrate what we accomplish together.
+
+Participation in public sharing is not required. Any class-wide grading incentives will be explained separately in Canvas.
+
+My hope is that students who already enjoy reading and creating will find opportunities to share their enthusiasm, while students who are less comfortable with these activities discover approaches that work for them.
+
+
+
+## Your First Steps ✅
+
+1. **Read the official syllabus** and review the Welcome module in Canvas. You can also consult the [course syllabus page](admin/course-syllabus.md).
+2. **Complete your Urban Experience Profile.**
+3. **Explore *The City Reader*** and submit your initial eight-Part interest ranking.
+4. **Consider your reading strategies** and whether you would like to try the optional AI Reading Buddy.
+5. **Choose your first Imagine Gallery grouping** and begin its Level 1 activities.
+
+I plan to be available for questions and discussion during the minimester, generally **1:00–5:00 p.m.** Check Canvas for current contact and meeting information.
+
+I look forward to seeing which paths through the book you choose, which authors capture your attention, and what you imagine along the way.
+
+**Welcome to URPN 201!**
