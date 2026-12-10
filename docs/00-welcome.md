@@ -162,9 +162,9 @@ My hope is that students who already enjoy reading and creating will find opport
 ## Your First Steps ✅
 
 1. **Read the official syllabus** and review the Welcome module in Canvas. You can also consult the [course syllabus page](admin/course-syllabus.md).
-2. **Complete your Urban Experience Profile.**
-3. **Explore *The City Reader*** and submit your initial eight-Part interest ranking.
-4. **Consider your reading strategies** and whether you would like to try the optional AI Reading Buddy.
+2. **Complete your [Urban Experience Profile](00.01-urban-experience-profile.md).**
+3. **Explore *The City Reader*** and submit your [initial eight-Part interest ranking](00.02-initial-interest-survey.md).
+4. **Consider your [reading strategies](resources/reading-strategies.md)** and whether you would like to try the optional AI Reading Buddy.
 5. **Choose your first Imagine Gallery grouping** and begin its Level 1 activities.
 
 I plan to be available for questions and discussion during the minimester, generally **1:00–5:00 p.m.** Check Canvas for current contact and meeting information.
