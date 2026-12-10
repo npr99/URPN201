@@ -6,7 +6,7 @@ This reference table follows the **sixth edition (2015)** of *The City Reader*, 
 
 ## How to use this table
 
-- **Image Gallery grouping** identifies the three sets of eligible readings: 1, 2, and 3. Students may complete the groupings in any order.
+- **Imagine Gallery grouping** identifies the three sets of eligible readings: 1, 2, and 3. Students may complete the groupings in any order.
 - **Year** is transcribed from the source/publication date printed with the selection heading in the book. **If no publication year is printed there, 2015 is used as instructed**, even when the original work may be older. A year in the *title itself* (such as 1840–1940) is not treated as a publication year.
 - **Pages** refer to **printed book page numbers**, not the PDF viewer page count. Article ranges are derived from successive table-of-contents starting pages.
 - Part introductions and the book introduction/prologue are included for orientation. Their year is shown as 2015 because no separate original publication year is specified.
@@ -14,7 +14,7 @@ This reference table follows the **sixth edition (2015)** of *The City Reader*, 
 
 ## Complete outline
 
-| Image Gallery grouping | Part | Author / contributor | Year | Title | Pages |
+| Imagine Gallery grouping | Part | Author / contributor | Year | Title | Pages |
 | --- | --- | --- | ---: | --- | ---: |
 | Orientation | Book | Richard T. LeGates and Frederic Stout | 2015 | Introduction | 1–4 |
 | Orientation | Prologue | Richard T. LeGates | 2015 | How to Study Cities | 5–10 |

@@ -1,4 +1,4 @@
-# Films and Urban Perspectives
+# Films
 
 ## Film viewing assignments
 

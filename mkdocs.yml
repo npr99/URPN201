@@ -6,24 +6,24 @@ theme:
 nav:
   - Home: index.md
   - "00 - Welcome and Getting Started": 00-welcome.md
-  - "01 - Part 1: The Evolution of Cities": 01-evolution-of-cities.md
-  - "02 - Part 2: Urban Culture and Society": 02-urban-culture-and-society.md
-  - "03 - Part 3: Urban Space": 03-urban-space.md
-  - "04 - Image Gallery 1: Parts 1–3": 04-image-gallery-1.md
-  - "05 - Part 4: Urban Politics, Governance, and Economics": 05-urban-politics-governance-economics.md
-  - "06 - Part 5: Urban Planning History and Visions": 06-urban-planning-history-and-visions.md
-  - "07 - Image Gallery 2: Parts 4–5": 07-image-gallery-2.md
-  - "08 - Part 6: Urban Planning Theory and Practice": 08-urban-planning-theory-and-practice.md
-  - "09 - Part 7: Urban Design and Placemaking": 09-urban-design-and-placemaking.md
-  - "10 - Part 8: Urban Futures and Global Challenges": 10-urban-futures-and-global-challenges.md
-  - "11 - Image Gallery 3: Parts 6–8": 11-image-gallery-3.md
-  - "12 - Films and Urban Perspectives": 12-films-and-urban-perspectives.md
-  - "13 - Final Presentation": 13-final-presentation.md
+  - "00.01 - Urban Experience Profile": 00.01-urban-experience-profile.md
+  - "00.02 - Initial Interest Survey": 00.02-initial-interest-survey.md
+  - "01 - Level 1: Explore and Select": 01-level1_explore_select.md
+  - "02 - Level 2: Examine and Reflect": 02-level2_examine_reflect.md
+  - "03 - Imagine Gallery": 03-imagine.md
+  - "04 - Films": 04-films.md
+  - "05 - Final Presentation": 05-final-presentation.md
+  - Readings:
+      - The City Reader outline: readings/the_city_reader_outline.md
+  - Course administration:
+      - Course syllabus: admin/course-syllabus.md
+      - TAMU CORE requirements and rubrics: admin/tamu-core-requirements-and-rubrics.md
+      - AICP Code of Ethics: admin/aicp-code-of-ethics.md
+      - Ethics policy: admin/ethics-policy.md
+      - Assessment rubrics: admin/assessment-rubrics.md
   - Course resources:
-      - Course syllabus: resources/course-syllabus.md
-      - TAMU CORE requirements and rubrics: resources/tamu-core-requirements-and-rubrics.md
-      - AICP Code of Ethics: resources/aicp-code-of-ethics.md
-      - Assessment rubrics: resources/assessment-rubrics.md
       - Reading strategies: resources/reading-strategies.md
-      - Accessibility and copyright: resources/accessibility-and-copyright.md
       - Artificial Intelligence Reading Buddy: resources/ai-reading-buddy.md
+      - In-text citations: resources/In_Text_Citation.md
+      - Field reading: resources/field-reading.md
+      - About the instructor: resources/rosenheim_aboutme.md
