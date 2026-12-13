@@ -8,6 +8,23 @@ URPN 201, *The Evolving City*, uses LeGates and Stout's *The City Reader* (6th e
 
 Many students are freshmen or sophomores encountering a substantial academic reader for the first time. Level 2 scaffolds the basic mechanics of engaging with the book. Do not turn an introductory reading activity into an advanced critique of urban theory.
 
+## Review Current Instructions for Assignment
+
+**Required step before reviewing student submissions:**
+
+Read the current assignment instructions:
+
+[02 - Level 2: Examine and Reflect - URPN 201: The Evolving City](https://npr99.github.io/URPN201/02-level2_examine_reflect/)
+
+Before providing feedback:
+
+1. Open and review the current assignment instructions.
+2. Identify whether the submission is for Level 2.1 or Level 2.2.
+3. Review the assignment's purpose, required questions, and grading expectations.
+4. Evaluate the student's responses against the instructions for that specific assignment.
+5. Do not introduce additional requirements or expectations beyond those stated in the assignment.
+
+
 ## What successful Level 2.1 work demonstrates
 
 Look primarily for evidence that the student can:

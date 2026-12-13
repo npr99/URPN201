@@ -1,25 +1,50 @@
-# 📖 P01 | Level 2: Examine and Reflect
+# 📖 Level 2: Examine and Reflect
 
-| | |
-| --- | --- |
-| **Points** | **2.5 proposed** towards Module Knowledge Checks |
-| **Estimated time** | 120–150 minutes |
-| **Submission** | Graded Canvas survey with three article reflections |
-| **Grading** | Completion and thoughtful effort using a Complete / Partial / Missing rubric |
+Level 2 has two separate Canvas graded surveys.
 
-## Overview
+First, you will preview the three articles you selected in Level 1.
+Then, you will connect your discoveries to your own experiences with
+cities and begin imagining a possible creative response.
 
-### 🎯 Purpose
+| Activity | Points | Submission | Grading |
+| --- | ---: | --- | --- |
+| **Level 2.1: Reading Reflections** | 1.50 | Canvas graded survey | Completion-based, subject to instructor review |
+| **Level 2.2: Urban Profile and Imagine** | 1.00 | Canvas graded survey | Completion-based, subject to instructor review |
+| **Total** | **2.50** | Two surveys | Thoughtful effort and completion |
 
-Examine the **three articles you selected in Level 1** for the same Part of *The City Reader*. Your goal is to learn how academic articles are organized, how authors present information, and how to identify the issue or problem an article addresses.
+> **Use the Canvas surveys for the Part you are studying.**
+> The instructions below describe both activities.
+> Submit your responses through Canvas.
 
-**You do not need to read the three articles in full.** This is a structured preview, not a full close reading.
+---
+
+# 📖 Level 2.1: Reading Reflections
+
+**Points:** 1.50  
+**Submission:** Canvas Graded Survey  
+**Grading:** Completion-based, subject to instructor review
+
+## 🎯 Purpose
+
+In Level 1, you explored a Part of *The City Reader* and selected
+three articles that interested you. In Level 2, you will examine
+those articles more closely.
+
+Your goal is to learn how academic articles are organized,
+how authors present information, and how to identify the issue
+or problem an article addresses.
+
+**You do not need to read all three articles in full.**
+
+This activity is a structured preview, not a full close reading.
 
 ## 📝 Instructions
 
 ### Step 1: Return to Your Three Selected Articles
 
-Find the three articles you selected in Level 1. For each article, record:
+Find the three articles you selected in Level 1.
+
+For each article, record:
 
 - Author's name
 - Original publication year
@@ -27,189 +52,378 @@ Find the three articles you selected in Level 1. For each article, record:
 
 ### Step 2: Preview Each Article
 
-For each article, examine:
+For each article:
 
-- Read the editors' introduction to the article
-- Read the author's introduction or opening paragraphs
-- Read the author's conclusion or closing paragraphs
-- Headings and subheadings
-- Tables, figures, maps, photographs, and other presentations of information
+- Read the editors' introduction to the article.
+- Read the author's introduction or opening paragraphs.
+- Read the author's conclusion or closing paragraphs.
+- Examine headings and subheadings.
+- Look for tables, figures, maps, photographs, and other
+  presentations of information.
 
-You are looking for the **structure and main issue**, not trying to master every argument or detail.
+Focus on the structure and main issue rather than trying
+to understand every argument or detail.
 
-### Step 3: Start the Level 2 Assessment
-Follow the instructions for each question. It is recommended that you complete your work outside of Canvas and copy and paste your work into the responses. 
+### Step 3: Write Your Three Article Reflections
 
-## 🧭 What's Next?
+For each article, use the Article Reflection Outline below
+to organize your response.
 
-After completing Level 1 and Level 2 for **Parts 1–3**, choose an article from that grouping to read **in full** for your imagine gallery assignment.
+You will find a separate survey question for each of your
+three articles.
+
+Copy the outline into each response and replace the
+instructions with your answers.
+
+## 📖 Article Reflection Outline
+
+**Author:**  
+**Original Year:**  
+**Full Title:**
+
+### Part A: Examine the Article's Structure
+
+**1. Organization**
+
+Does the article have labeled introduction and conclusion
+sections? Does it use headings and subheadings?
+
+If not, how is it organized?
+
+**2. Evidence**
+
+What kinds of evidence (if any) are discussed in the editors'
+introduction or that you notice, such as historical accounts,
+observations, statistics, case studies, or other sources?
+
+**3. Presentation of Numerical Data or Observable Facts**
+
+Does the article present information through tables, figures,
+maps, photographs, or written descriptions?
+
+If yes, briefly describe what you notice.
+
+### Part B: Identify the Issue or Problem
+
+**4. Issue or Problem**
+
+Read the editors' introduction and the author's introduction
+or opening paragraphs.
+
+Find a direct quote that identifies the issue, problem,
+or question addressed by the article.
+
+Include an in-text citation and page number.
+
+Briefly explain what the quote tells you.
+
+If you cannot find a suitable quote, summarize the issue
+in your own words and explain why a direct quotation was
+difficult to identify.
+
+**Do not invent a quotation.**
+
+**5. Reading Experience**
+
+How easy or difficult was it to identify the issue or problem?
+
+Did the editors' introduction help?
+
+Are you still uncertain about the issue or problem?
+
+**For your submission:** Copy the above outline and replace
+the instructions with your responses.
+
+## ✅ Grading Rubric
+
+This graded survey is worth **1.50 points**.
+
+Each article reflection is worth **0.50 points**.
+
+You will automatically receive credit for completing this survey,
+subject to my review.
+
+I may adjust your grade if responses are incomplete or do not
+address the questions.
+
+I will contact you if revisions are needed.
+
+The survey allows unlimited attempts, so you can revise
+and resubmit your work.
+
+You receive credit for thoughtful effort and addressing
+the questions, not for expressing a particular opinion
+or producing a polished response.
 
 ---
 
-# Canvas Survey Questions
+# 💡 Level 2.2: Urban Profile and Imagine
 
-## Question 1: 📖 Article 1 Reflection
+**Points:** 1.00  
+**Submission:** Graded Canvas Survey  
+**Grading:** Completion
 
-**Type:** Essay  
-**Required:** Yes  
-**Points:** 0.50
+## 🎯 Purpose
 
-Examine the first article you selected in Level 1. **You do not need to read the full article.**
+In Level 1, you explored a Part of *The City Reader*
+and selected three articles that interested you.
 
-At the top of your response, provide **Author, Original Year, and Full Title**.
+In Level 2, you examined those articles more closely.
 
-**Part A: Examine the Article's Structure**
+Now take a moment to reflect on what you discovered
+and imagine what you might create.
 
-1. **Organization:** Does the article have labeled introduction and conclusion sections? Does it use headings and subheadings? If not, how is it organized?
-2. **Evidence:** What kinds of evidence (if any) are discussed in the Editor's Introduction or that you notice, such as historical accounts, observations, statistics, case studies, or other sources?
-3. **Presentation of Numerical Data or Observable Facts:** Does the article present information through tables, figures, maps, photographs, or written descriptions? If yes, provide a brief description of what you notice.
+This activity connects your reading to your personal
+experiences with cities and helps you explore ideas
+for the Imagine Gallery.
 
-**Part B: Identify the Issue or Problem**
+## 📝 Instructions
 
-4. **Issue or Problem:** Read the editors' introduction and the author's introduction or opening paragraphs. Find a **direct quote** that identifies the issue, problem, or question addressed by the article. Include an in-text citation and page number. Explain briefly what the quote tells you. **If you cannot find a suitable quote**, summarize the issue in your own words and explain why a direct quotation was difficult to identify. Do not invent a quotation.
+Respond to the questions in the Canvas survey.
 
-5. **Reading Experience:** How easy or difficult was it to identify the issue or problem? Did the editors' introduction help? Are you still uncertain about the issue or problem?
+There are no right or wrong answers.
 
-### Article Reflection Rubric (each article: 0.50 points)
+Your responses should reflect your own experiences,
+observations, questions, and ideas.
 
-| Criterion | Complete | Partial | Missing |
-| --- | --- | --- | --- |
-| **Article Identification and Structure** | **0.10:** Author, year, title, and organization described | **0.05:** Some information missing or incomplete | **0.00:** Not addressed |
-| **Evidence and Presentation** | **0.20:** Identifies evidence and gives an example of numerical data or observable facts | **0.10:** Some elements missing or unclear | **0.00:** Not addressed |
-| **Issue or Problem** | **0.20:** Relevant quote with citation and explanation, **or** explanation of why no suitable quote was found plus a summary; reflects on difficulty | **0.10:** Issue identified, but quotation, explanation, citation, or reflection incomplete | **0.00:** Not addressed |
-| **Maximum per article** | **0.50** | | |
+You do not need to have changed your perspective
+or developed a complete creative idea.
 
-Each criterion is scored independently. The purpose is to encourage careful observation and reflection, not to reward longer responses.
+Uncertainty and curiosity are part of the learning process.
 
+## 🏙️ Question 1: Urban Profile Update
 
-## Question 2: 🔎 Article 2 Reflection
+Think back to your initial Urban Profile and the three articles
+you examined in this Part of *The City Reader*.
 
-Repeat ** Instructions from Question 1**.
+Did any of the articles:
 
-## Question 3: 🔎 Article 3 Reflection
+- Introduce an unfamiliar concept?
+- Challenge or clarify an assumption you had about cities?
+- Strengthen an idea you already held?
+- Raise a new question about your urban experiences?
 
-Repeat ** Instructions from Question 1**.
+**Your reflection:**
 
-## Question 4: 💡 Urban Profile Check-In
+Identify at least one author whose ideas influenced,
+challenged, or reinforced your thinking about cities.
 
-**Type:** Essay  
-**Required:** Yes
-**Points:** 0.50
+Include a direct quote or summarize an idea from the author
+that was particularly meaningful to you.
 
-Think back to your initial Urban Profile. Did any of the three article previews in this Part of The City Reader introduce an unfamiliar concept, challenge or clarify an assumption, or strengthen an idea you already held about cities?
+Include an in-text citation.
 
-Briefly describe one connection that connects to at least one course learning outcome.
+Explain how this idea connects to your evolving Urban Profile
+and at least one **course learning outcome**.
 
-It is fine to say that you are uncertain or that your perspective has not changed.
+You do not need to change your perspective.
 
-**Example:** “One article introduced a question about how transportation influences urban growth. I had mostly thought about transportation as a way to travel, but now I am wondering how it shapes where people live.”
+You may explain how an author's ideas reinforced your existing
+understanding, challenged an assumption, or introduced
+a question you want to explore.
 
-## Question 5: Imagination Sparks
+---
 
-**Type:** Essay  
-**Required:** Yes
-**Points:** 0.50
+## 🎨 Question 2: Imagination Sparks
 
-Did any of the articles in this Part of The City Reader spark your imagination?
+Did any of the articles in this Part of *The City Reader*
+spark your imagination?
 
-Can you imagine something you might create to communicate an idea from the article, connect it to a course learning outcome, or express how it influences your perspective?
+Think about something you might create to:
 
-Your creation might be a photograph, drawing, diagram, song, poem, video, or another form of creative expression. You may also use AI to assist with your creative process.
+- Communicate an idea from an article.
+- Connect an article to a course learning outcome.
+- Express how an article influences your perspective on cities.
+- Help someone else see cities in a new way.
 
-Take a few minutes to imagine what you might create for the Imagine Gallery. Note that sharing your work with the class is optional. For full credit on the assignment your submission will only be viewed by the instructor.
+Your creation might be a photograph, drawing, diagram,
+poem, song, short video, or another form of creative expression.
 
-If nothing comes to mind yet, that's okay. Simply explain that you're still exploring possibilities.
+You may create something yourself, use existing materials
+with appropriate attribution, or use AI to assist with
+your creative process.
 
-## Question 6: AI Use summary
+**Your reflection:**
 
-**Type:** Essay  
-**Required:** Yes
-**Points:** 0.00
+Describe an idea for something you might create
+for the Imagine Gallery.
 
-Did you use AI while completing this assignment?
+What article or concept inspired your idea?
 
-If so, briefly describe:
+What would you like someone else to understand, question,
+or imagine through your creation?
 
-- Which AI tool you used.
-- How you used it.
-- Whether it helped you understand the readings, explore ideas, or develop your responses.
+**If you do not have an idea yet, that's okay.**
 
-If you used the course AI Reading Buddy, you may ask it to prepare a summary of your interaction. Review the summary before submitting it to make sure it accurately reflects your experience.
+Describe something from the readings that interested you
+or that you would like to explore further.
 
-If you did not use AI simply state "I did not use AI".
+You are not committing to this idea.
 
--------
+Your final Imagine Gallery contribution may be different.
 
-## 💡 Example Student Responses
+---
 
-The following examples demonstrate the expected format and level of detail.
+## 💡 Question 3: Unfamiliar Words and Concepts
 
-**The article and quotation are fictional and are not from *The City Reader*.** Your responses should refer to the actual articles you selected.
+Did you encounter any unfamiliar words, concepts, or phrases
+while reading for this assignment?
 
-Brief, thoughtful responses are sufficient. You are welcome to express uncertainty, ask questions, and describe ideas you are still exploring.
+If so, identify one or two examples.
 
-### Question 1: 📖 Article 1 Reflection
+Did you try to learn more about them?
+
+For example, did you search the internet, ask AI, discuss
+the topic with someone, or use another approach?
+
+I am interested in learning which concepts might need
+additional explanation during the course.
+
+If nothing stood out as unfamiliar, simply say so.
+
+### 💬 Example Responses
+
+- "I wasn't familiar with the term urban morphology.
+  I searched online to learn what it means."
+
+- "I wasn't sure what the authors meant by urban theory.
+  I asked AI for an explanation, but I still have questions."
+
+- "No unfamiliar words or concepts stood out."
+
+---
+
+## ✅ Grading
+
+This is a graded survey worth **1.0 point**.
+
+You receive credit for completing the survey,
+not for expressing a particular opinion or producing
+a polished response.
+
+You will automatically receive credit for completing
+the survey, subject to my review.
+
+I may adjust your grade if responses are incomplete
+or do not address the questions.
+
+I will contact you if revisions are needed.
+
+The survey allows unlimited attempts, so you can revise
+and resubmit your work.
+
+---
+
+# 🧭 What's Next?
+
+After completing Level 1, Level 2.1, and Level 2.2
+for all Parts in your Imagine Gallery grouping,
+choose an article from that grouping to read in full
+for your Imagine Gallery contribution.
+
+---
+
+# 💡 Example Student Responses
+
+These **fictional examples** illustrate the kind of brief,
+thoughtful responses that are sufficient.
+
+The example article and quotation are **not** from
+*The City Reader*.
+
+Your own responses should refer to the actual articles
+you selected.
+
+## Level 2.1: Example Article Reflection
 
 **Author:** Example Author  
-**Year:** 2020  
-**Title:** How Transportation Shapes Cities
+**Original Year:** 2020  
+**Full Title:** How Transportation Shapes Cities
 
-#### Part A: Examine the Article's Structure
+### Part A: Examine the Article's Structure
 
-**Organization:** The article has an introduction and conclusion, with several headings describing changes in transportation and urban development.
+**1. Organization**
 
-**Evidence:** The editors' introduction mentions historical examples of cities expanding as transportation technology changed.
+The article has an introduction and conclusion, with several
+headings describing changes in transportation and urban development.
 
-**Presentation of Numerical Data or Observable Facts:** The article includes a map showing how a city expanded over time. I noticed that newer neighborhoods developed farther from the city center.
+**2. Evidence**
 
-#### Part B: Identify the Issue or Problem
+The editors' introduction mentions historical examples
+of cities expanding as transportation technology changed.
 
-**Issue or Problem:**
+**3. Presentation of Numerical Data or Observable Facts**
 
-> "As transportation systems changed, cities expanded outward, creating new opportunities and challenges for urban development" (Example Author, 2020, p. 12).
+The article includes a map showing how a city expanded over time.
 
-I think the issue is how transportation influences where cities grow and where people live.
+I noticed that newer neighborhoods developed farther
+from the city center.
 
-**Reading Experience:** It was fairly easy to identify the issue because the editors' introduction explained it. However, I'm still wondering whether transportation causes cities to expand or whether expanding cities create the need for new transportation.
+### Part B: Identify the Issue or Problem
 
-### Question 2: 🔎 Article 2 Reflection
+**4. Issue or Problem**
 
-Follow the same format as Question 1 for your second selected article.
+"As transportation systems changed, cities expanded outward,
+creating new opportunities and challenges for urban development"
+(Example Author, 2020, p. 12).
 
-### Question 3: 🔎 Article 3 Reflection
+I think the issue is how transportation influences where
+cities grow and where people live.
 
-Follow the same format as Question 1 for your third selected article.
+**5. Reading Experience**
 
-### Question 4: 💡 Urban Profile Check-In
+It was fairly easy to identify the issue because
+the editors' introduction explained it.
 
-In my Urban Profile, I wrote about growing up in a suburban neighborhood where my family drove almost everywhere.
+However, I'm still wondering whether transportation causes
+cities to expand or whether expanding cities create
+the need for new transportation.
 
-The article about transportation made me think differently about that experience. I had always thought of driving as a personal choice, but now I'm wondering how the design of my neighborhood influenced that choice.
+---
 
-This connects to the learning outcome **"Analyze and describe city evolution over time and identify forces that drive the change."**
+## Level 2.2: Example Urban Profile Update
 
-I hadn't considered transportation as one of the forces shaping the development of my neighborhood.
+In my Urban Profile, I wrote about growing up in a suburban
+neighborhood where my family drove almost everywhere.
 
-### Question 5: 🎨 Imagination Sparks
+The article about transportation made me wonder how the
+design of my neighborhood influenced that experience.
 
-I was thinking about creating two drawings of the same neighborhood.
+I had not considered transportation as one of the forces
+shaping where I lived.
 
-One would show what the neighborhood looks like today, with wide roads, parking lots, and houses separated from stores.
+The author's discussion of transportation and urban growth
+connects to the course learning outcome about understanding
+how cities develop and change.
 
-The other would imagine what it might look like if people could walk to more places.
+---
 
-I think this could help communicate how transportation influences urban development.
+## Level 2.2: Example Imagination Sparks
 
-I'm not sure whether I would draw the images myself or use AI to help create them.
+I might create two drawings of the same neighborhood:
+one showing its current roads and parking lots and another
+imagining what it could look like if people could walk
+to more places.
 
-### Question 6: 🤖 AI Use Summary
+I'm not sure yet whether I would draw them myself
+or use AI to help.
 
-I used ChatGPT to help me understand what the author meant by urban expansion. I asked it to explain the concept using examples from everyday life.
+I would like someone looking at the drawings to think
+about how neighborhood design influences everyday life.
 
-I also asked AI to suggest different ways I might illustrate how transportation influences neighborhoods.
+---
 
-I used those suggestions to develop my own idea for the Imagine Gallery.
+## Level 2.2: Example Unfamiliar Words and Concepts
 
-**Alternative response for students who did not use AI:**
+I wasn't familiar with the term urban morphology.
 
-> I did not use AI.
+I searched online and learned that it refers to the
+physical form and structure of cities.
+
+I would like to understand more about how urban
+morphology influences people's experiences of cities.
+
+---
+
+*AI use is optional. Follow the AI-use disclosure question
+provided in each Canvas survey, where applicable.*
