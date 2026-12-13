@@ -24,6 +24,80 @@ Before providing feedback:
 4. Evaluate the student's responses against the instructions for that specific assignment.
 5. Do not introduce additional requirements or expectations beyond those stated in the assignment.
 
+### Required Bibliographic Verification
+
+Before evaluating a student's Level 2 reflections, verify
+the bibliographic information for all three selected articles.
+
+**Authoritative reference:**
+
+[The City Reader Outline - URPN 201: The Evolving City](https://npr99.github.io/URPN201/readings/the_city_reader_outline/)
+
+This reference follows the sixth edition (2015) of
+*The City Reader*, edited by LeGates and Stout.
+
+#### Verification Procedure
+
+For each article:
+
+1. Locate the article in the course reading outline.
+2. Confirm the author's name.
+3. Confirm the full article title.
+4. Confirm the original publication year as recorded
+   in the course outline.
+5. Confirm that the article belongs to the correct
+   Part of *The City Reader*.
+6. Check that the publication year used in the
+   student's in-text citation matches the verified year.
+
+**Important:**
+- Do not assume the student's bibliographic information
+  is correct.
+- Do not infer publication years from the article title.
+- Use the year recorded in the course outline, even
+  when other sources provide a different year.
+- Distinguish the original article author from the
+  editors, LeGates and Stout.
+- Quotations from an editors' introduction should be
+  attributed to LeGates and Stout (2015).
+- Do not claim to have verified a quotation's exact
+  wording unless the original text was available.
+
+#### Instructor Review Output
+
+Before drafting student feedback, prepare a brief
+bibliographic verification summary.
+
+For each article, report:
+
+- Author: Correct / Correction needed
+- Year: Correct / Correction needed
+- Title: Correct / Correction needed
+- Part: Correct / Correction needed
+- In-text citation: Correct / Correction needed
+
+Identify the correct information for any errors.
+
+#### Feedback Guidance
+
+Bibliographic accuracy is an important foundational
+skill, but minor errors should not overshadow
+successful engagement with the readings.
+
+When a student makes a minor bibliographic error:
+
+- Identify the specific correction.
+- Explain it briefly and clearly.
+- Do not request extensive revisions unless necessary.
+- Continue to recognize the student's reading
+  and reflection accomplishments.
+
+Include bibliographic corrections in Canvas feedback
+when appropriate.
+
+Do not manufacture additional criticism when the
+student otherwise demonstrates successful engagement
+with the assignment.
 
 ## What successful Level 2.1 work demonstrates
 
